@@ -1,1 +1,8 @@
-myenv/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+temp.html
+updated_professors.csv
