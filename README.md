@@ -1,6 +1,11 @@
 # 🎓 Professor Info Extractor
  
-A Streamlit app that scrapes professor profile pages and uses a [Groq](https://groq.com) LLM to extract **name, email, research field, research interests, and department** into a CSV.
+A Streamlit app that scrapes professor profile pages and uses a [Groq](https://groq.com) LLM to extract **name, email, research field, research interests and department** into a CSV.
+
+## Live Demo
+**[https://profesor-info-extractor.streamlit.app/](https://profesor-info-extractor.streamlit.app/)**
+
+No setup needed. Enter your own Groq API key in the sidebar and run it in the browser.
 
 ## Features
 - Bring your own Groq API key, entered in the sidebar and never stored
