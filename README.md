@@ -16,7 +16,7 @@ No setup needed. Enter your own Groq API key in the sidebar and run it in the br
 - CSV upload or pasted URLs, live progress and CSV download
 
 ## Setup
-Requires Python 3.9+ and a [Groq API key](https://console.groq.com/keys).
+Requires Python 3.1+ and a [Groq API key](https://console.groq.com/keys).
 
 ```bash
 git clone https://github.com/hamzaaumerr/professor-info-extractor.git
